@@ -1,0 +1,9 @@
+# .github/metadata.yaml
+description: "The Internet Protocol namespace that the IP packages share."
+topics:
+  - compositions
+  - internet-protocol
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: compositions
