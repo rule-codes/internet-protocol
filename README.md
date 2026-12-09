@@ -1,6 +1,6 @@
 # internet-protocol
 
-Use this package for the `InternetProtocol` namespace that the Internet Protocol packages share, also named `IP`. It declares `InternetProtocol`, its acronym `IP`, and nothing else. For an address of either version, use swift-ip-address (`IP.Address`). Version 4 of the protocol is IETF RFC 791, in swift-ietf-rfc-791; the addresses of version 6 are RFC 4291, in swift-ietf-rfc-4291.
+Use this package for the `InternetProtocol` namespace that the Internet Protocol packages share, also named `IP`. It declares `InternetProtocol`, its acronym `IP`, and nothing else. For an address of either version, use ip-address (`IP.Address`). Version 4 of the protocol is IETF RFC 791, in ietf-rfc-791; the addresses of version 6 are RFC 4291, in ietf-rfc-4291.
 
 ## Laws
 
