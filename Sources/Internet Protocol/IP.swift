@@ -1,1 +1,1 @@
-public typealias IP = InternetProtocol
+public typealias IP = `Internet Protocol`
