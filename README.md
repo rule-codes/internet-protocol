@@ -1,7 +1,31 @@
 # internet-protocol
 
-Use this package for the `InternetProtocol` namespace that the Internet Protocol packages share, also named `IP`. It declares `InternetProtocol`, its acronym `IP`, and nothing else. For an address of either version, use ip-address (`IP.Address`). Version 4 of the protocol is IETF RFC 791, in ietf-rfc-791; the addresses of version 6 are RFC 4291, in ietf-rfc-4291.
+The Internet Protocol namespace that the IP packages share.
 
-## Laws
+Class: composition.
 
-- `InternetProtocol` is an uninhabited namespace, and `IP` is its typealias. A package that names a part of the Internet Protocol declares it beneath this namespace and depends on this package.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/internet-protocol", branch: "main")`
+- `.product(name: "Internet Protocol", package: "internet-protocol")`
+
+## Products
+
+- `Internet Protocol` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Internet_Protocol
+
+- `IP` (typealias)
+- `Internet Protocol` (enum)
